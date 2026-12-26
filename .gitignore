@@ -1,0 +1,5 @@
+screenshots/
+whitnery-rename-log.tsv
+*.bak
+*.tmp
+*.metaclean.tmp
